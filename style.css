@@ -86,7 +86,7 @@ button { font: inherit; }
 .callout-line { width: 34px; height: 2px; background: var(--blue-mid); }
 .services-section { max-width: none; background: var(--surface-alt); padding-left: max(28px, calc((100vw - 1124px)/2)); padding-right: max(28px, calc((100vw - 1124px)/2)); }
 .centered { text-align: center; }
-.section-intro { max-width: 620px; margin: 15px auto 0; color: var(--muted); font-size: 13px; }
+.section-intro { max-width: 620px; margin: 15px 0 0; color: var(--muted); font-size: 13px; }
 .service-grid { display: grid; grid-template-columns: repeat(4,1fr); gap: 16px; margin-top: 48px; }
 .service-card { background: var(--surface); border: 1px solid var(--border); border-radius: 10px; padding: 25px 21px; box-shadow: 0 8px 25px rgba(14,39,75,.035); }
 .service-card.featured { border-top: 3px solid var(--blue-mid); }
